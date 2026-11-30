@@ -3,6 +3,58 @@
   "slug": "science",
   "articles": [
     {
+      "id": "0a54d08845c5",
+      "title": "Night owls face a 70% higher risk of early retirement due to poor health",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-11-29T21:54:32+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": true
+    },
+    {
+      "id": "15afd3242d80",
+      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-11-29T21:03:01+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "5a7c0cff3366",
+      "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-11-29T20:02:24+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "f02ec3734d03",
+      "title": "This anti-aging supplement improved blood vessel function in just 60 minutes",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-11-29T19:19:07+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
       "id": "2c44f8538a9c",
       "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
       "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
@@ -13,7 +65,7 @@
       "thumbnail": null,
       "sourceType": "rss",
       "commentCount": 0,
-      "isFeatured": true
+      "isFeatured": false
     },
     {
       "id": "d6fe22a12450",
@@ -100,32 +152,6 @@
       "source": "Science Daily",
       "category": "science",
       "timestamp": "2026-11-29T04:13:43+00:00",
-      "score": 0,
-      "thumbnail": null,
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "96fe7cae7c4a",
-      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
-      "source": "Science Daily",
-      "category": "science",
-      "timestamp": "2026-11-28T23:15:58+00:00",
-      "score": 0,
-      "thumbnail": null,
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "8e6c413582b3",
-      "title": "Blackbirds may recognize venomous snakes without ever encountering them",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
-      "source": "Science Daily",
-      "category": "science",
-      "timestamp": "2026-11-28T22:18:11+00:00",
       "score": 0,
       "thumbnail": null,
       "sourceType": "rss",
