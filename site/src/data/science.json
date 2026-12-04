@@ -3,6 +3,58 @@
   "slug": "science",
   "articles": [
     {
+      "id": "5c4fb640fc44",
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-04T02:36:17+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": true
+    },
+    {
+      "id": "76db0271d89b",
+      "title": "This ancient herbal remedy could make it easier to drink less alcohol",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-04T02:33:12+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "ea2d367f0d98",
+      "title": "Scientists discover an overlooked protein that may play a key role in Alzheimer’s",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193135.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-04T02:07:52+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "ef9a6556b1c9",
+      "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+      "url": "https://www.nature.com/articles/s41586-026-11503-6",
+      "source": "Nature",
+      "category": "science",
+      "timestamp": "2026-12-04T00:00:00+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
       "id": "b445a431aca8",
       "title": "A rare runaway pulsar hurtles away from home",
       "url": "https://www.nature.com/articles/d41586-026-03915-1",
@@ -13,7 +65,85 @@
       "thumbnail": null,
       "sourceType": "rss",
       "commentCount": 0,
-      "isFeatured": true
+      "isFeatured": false
+    },
+    {
+      "id": "3c77e43075b6",
+      "title": "Why AI alone can’t end language inequality in science",
+      "url": "https://www.nature.com/articles/d41586-026-03959-3",
+      "source": "Nature",
+      "category": "science",
+      "timestamp": "2026-12-04T00:00:00+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "97833a8e50d2",
+      "title": "What the world’s biggest AI research conference reveals about the future of the field",
+      "url": "https://www.nature.com/articles/d41586-026-02726-8",
+      "source": "Nature",
+      "category": "science",
+      "timestamp": "2026-12-04T00:00:00+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "22117f5c82df",
+      "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
+      "url": "https://www.nature.com/articles/d41586-026-03759-9",
+      "source": "Nature",
+      "category": "science",
+      "timestamp": "2026-12-04T00:00:00+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "cf441506e56f",
+      "title": "The suns of Jupiter",
+      "url": "https://www.nature.com/articles/d41586-026-03526-w",
+      "source": "Nature",
+      "category": "science",
+      "timestamp": "2026-12-04T00:00:00+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "ed88783455ba",
+      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-03T23:21:49+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "62f28ff2298e",
+      "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-03T22:19:50+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
     }
   ]
 }
