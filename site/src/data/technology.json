@@ -3,6 +3,19 @@
   "slug": "technology",
   "articles": [
     {
+      "id": "73e35a2301ca",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "source": "Ars Technica",
+      "category": "technology",
+      "timestamp": "2026-12-06T12:15:42+00:00",
+      "score": 0,
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": true
+    },
+    {
       "id": "7b138666e6c3",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
@@ -13,7 +26,7 @@
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "sourceType": "rss",
       "commentCount": 0,
-      "isFeatured": true
+      "isFeatured": false
     },
     {
       "id": "1f93e2fe700c",
@@ -206,19 +219,6 @@
       "timestamp": "2026-12-05T08:00:00-05:00",
       "score": 0,
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "7bb9b9bbc61a",
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "source": "Ars Technica",
-      "category": "technology",
-      "timestamp": "2026-12-05T12:00:40+00:00",
-      "score": 0,
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
       "sourceType": "rss",
       "commentCount": 0,
       "isFeatured": false
