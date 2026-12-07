@@ -3,6 +3,32 @@
   "slug": "technology",
   "articles": [
     {
+      "id": "3d1ecf2fe3e6",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "source": "The Verge",
+      "category": "technology",
+      "timestamp": "2026-12-06T20:05:21-05:00",
+      "score": 0,
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": true
+    },
+    {
+      "id": "9d94f2ebc19e",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "timestamp": "2026-12-06T21:42:49+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
       "id": "221352448e88",
       "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
       "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
@@ -13,7 +39,7 @@
       "thumbnail": null,
       "sourceType": "rss",
       "commentCount": 0,
-      "isFeatured": true
+      "isFeatured": false
     },
     {
       "id": "7562d5786577",
@@ -154,19 +180,6 @@
       "timestamp": "2026-12-06T12:15:42+00:00",
       "score": 0,
       "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "7b138666e6c3",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "source": "The Verge",
-      "category": "technology",
-      "timestamp": "2026-12-05T17:46:47-05:00",
-      "score": 0,
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "sourceType": "rss",
       "commentCount": 0,
       "isFeatured": false
