@@ -3,6 +3,58 @@
   "slug": "ph-news",
   "articles": [
     {
+      "id": "6fb7e4d5b9b1",
+      "title": "In 2026, US and China used often as ammunition in Marcos-Duterte feud",
+      "url": "https://www.philstar.com/headlines/2026/12/19/2577223/2026-us-and-china-used-often-ammunition-marcos-duterte-feud",
+      "source": "PhilStar",
+      "category": "ph_news",
+      "timestamp": "2026-12-19T08:00:00+08:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": true
+    },
+    {
+      "id": "56b10b7989c2",
+      "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1013114/offered-a-job-not-a-war-southeast-asians-duped-into-russia-s-fight/story/",
+      "source": "GMA News",
+      "category": "ph_news",
+      "timestamp": "2026-12-19T07:07:57+08:00",
+      "score": 0,
+      "thumbnail": "https://images.gmanews.tv/webpics/2026/12/926158913_2243869149494133_8444921411295742453_n_2026_12_01_16_26_49.jpg",
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "86dc6719c6d4",
+      "title": "UK PM Burnham wants consensus on new Senate after rare intervention by King",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1013111/uk-pm-burnham-wants-consensus-on-new-senate-after-rare-intervention-by-king/story/",
+      "source": "GMA News",
+      "category": "ph_news",
+      "timestamp": "2026-12-19T04:45:00+08:00",
+      "score": 0,
+      "thumbnail": "https://images.gmanews.tv/webpics/2026/12/uk_house_of_lords_2026_12_19_03_58_34.jpg",
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "a43a2b97c506",
+      "title": "Hundreds attend funeral for Chinese immigrant killed on New York subway",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1013110/hundreds-attend-funeral-for-chinese-immigrant-killed-on-new-york-subway/story/",
+      "source": "GMA News",
+      "category": "ph_news",
+      "timestamp": "2026-12-19T04:45:00+08:00",
+      "score": 0,
+      "thumbnail": "https://images.gmanews.tv/webpics/2026/12/liang_funeral_us_2026_12_19_03_46_48.jpg",
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
       "id": "7a110417afc1",
       "title": "Upsilon lawyer questions direction of CIDG probe into Basti Roque's death",
       "url": "https://www.gmanetwork.com/news/topstories/nation/1013106/upsilon-lawyer-questions-direction-of-cidg-probe-into-basti-roque-s-death/story/",
@@ -13,7 +65,7 @@
       "thumbnail": "https://images.gmanews.tv/webpics/2026/12/roque_2026_12_07_09_27_44.jpg",
       "sourceType": "rss",
       "commentCount": 0,
-      "isFeatured": true
+      "isFeatured": false
     },
     {
       "id": "967b246a9ac2",
@@ -146,19 +198,6 @@
       "isFeatured": false
     },
     {
-      "id": "272eab2adb66",
-      "title": "Sandiganbayan denies bail for Jinggoy",
-      "url": "https://www.philstar.com/headlines/2026/12/19/2577816/sandiganbayan-denies-bail-jinggoy",
-      "source": "PhilStar",
-      "category": "ph_news",
-      "timestamp": "2026-12-19T00:00:00+08:00",
-      "score": 0,
-      "thumbnail": null,
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
       "id": "0d04aa43d81e",
       "title": "ICC revises hearing schedule for Rodrigo Duterte's trial",
       "url": "https://www.gmanetwork.com/news/topstories/nation/1013104/icc-revises-hearing-schedule-for-rodrigo-duterte-s-trial/story/",
@@ -180,19 +219,6 @@
       "timestamp": "2026-12-18T23:13:28+08:00",
       "score": 0,
       "thumbnail": "https://images.gmanews.tv/webpics/2021/08/comelec_2021_08_23_16_39_43.jpg",
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "81b384221e6f",
-      "title": "HIGHLIGHTS: Impeachment trial of Vice President Sara Duterte",
-      "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
-      "source": "Rappler",
-      "category": "ph_news",
-      "timestamp": "2026-12-18T22:53:03+08:00",
-      "score": 0,
-      "thumbnail": "https://www.youtube.com/embed/UTJGh1DulZ4",
       "sourceType": "rss",
       "commentCount": 0,
       "isFeatured": false
@@ -232,32 +258,6 @@
       "timestamp": "2026-12-18T22:41:36+08:00",
       "score": 0,
       "thumbnail": "https://images.gmanews.tv/webpics/2026/12/motorist_2026_12_18_22_36_52.jpg",
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "64b3e19ce4c9",
-      "title": "Almost 30 Filipinos rescued from alleged scam hub in Laoag; 4 Chinese arrested",
-      "url": "https://www.gmanetwork.com/news/topstories/metro/1013100/almost-30-filipinos-rescued-from-alleged-scam-hub-in-laoag-4-chinese-arrested/story/",
-      "source": "GMA News",
-      "category": "ph_news",
-      "timestamp": "2026-12-18T22:33:04+08:00",
-      "score": 0,
-      "thumbnail": "https://images.gmanews.tv/webpics/2026/12/Laoag_scam_hub_2026_12_18_22_27_23.jpg",
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "0b9fee1f658f",
-      "title": "Jinggoy Estrada to file motion for reconsideration after bail denial",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1013099/jinggoy-estrada-to-file-motion-for-reconsideration-after-bail-denial/story/",
-      "source": "GMA News",
-      "category": "ph_news",
-      "timestamp": "2026-12-18T22:08:14+08:00",
-      "score": 0,
-      "thumbnail": "https://images.gmanews.tv/webpics/2026/03/Screenshot_2026-03-12_115342_2026_03_12_11_54_03.png",
       "sourceType": "rss",
       "commentCount": 0,
       "isFeatured": false
