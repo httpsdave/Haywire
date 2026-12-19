@@ -3,6 +3,32 @@
   "slug": "science",
   "articles": [
     {
+      "id": "a94c9fa435b2",
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-18T23:11:40+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": true
+    },
+    {
+      "id": "e368818018fc",
+      "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-18T21:35:19+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
       "id": "d92219c50025",
       "title": "Scientists reveal the hidden cost of losing weight too quickly",
       "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
@@ -13,7 +39,7 @@
       "thumbnail": null,
       "sourceType": "rss",
       "commentCount": 0,
-      "isFeatured": true
+      "isFeatured": false
     },
     {
       "id": "50c55f435c54",
@@ -35,58 +61,6 @@
       "source": "Science Daily",
       "category": "science",
       "timestamp": "2026-12-18T07:40:54+00:00",
-      "score": 0,
-      "thumbnail": null,
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "b513f166e076",
-      "title": "Ancient Romans may have loved this mysterious plant into extinction",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
-      "source": "Science Daily",
-      "category": "science",
-      "timestamp": "2026-12-18T07:08:57+00:00",
-      "score": 0,
-      "thumbnail": null,
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "f27f578f7c51",
-      "title": "Engineers create revolutionary new sound technology that could transform music",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
-      "source": "Science Daily",
-      "category": "science",
-      "timestamp": "2026-12-18T06:53:27+00:00",
-      "score": 0,
-      "thumbnail": null,
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "e26f89860b40",
-      "title": "How prehistoric poop may have changed life on Earth forever",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
-      "source": "Science Daily",
-      "category": "science",
-      "timestamp": "2026-12-18T06:32:48+00:00",
-      "score": 0,
-      "thumbnail": null,
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "4d4ee467e260",
-      "title": "Your voice may reveal how fast your brain and body are aging",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-      "source": "Science Daily",
-      "category": "science",
-      "timestamp": "2026-12-18T05:47:39+00:00",
       "score": 0,
       "thumbnail": null,
       "sourceType": "rss",
