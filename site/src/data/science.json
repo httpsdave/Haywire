@@ -3,6 +3,19 @@
   "slug": "science",
   "articles": [
     {
+      "id": "75daa5bd0076",
+      "title": "100 Years of Attenborough: a festive song by <i>Nature</i>",
+      "url": "https://www.nature.com/articles/d41586-026-04164-y",
+      "source": "Nature",
+      "category": "science",
+      "timestamp": "2026-12-19T00:00:00+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": true
+    },
+    {
       "id": "a94c9fa435b2",
       "title": "Honeybee semen contains a secret weapon against a deadly parasite",
       "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
@@ -13,7 +26,7 @@
       "thumbnail": null,
       "sourceType": "rss",
       "commentCount": 0,
-      "isFeatured": true
+      "isFeatured": false
     },
     {
       "id": "e368818018fc",
