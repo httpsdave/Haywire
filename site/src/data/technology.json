@@ -3,6 +3,58 @@
   "slug": "technology",
   "articles": [
     {
+      "id": "431abc4e7b8b",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "technology",
+      "timestamp": "2026-12-20T09:00:00-05:00",
+      "score": 0,
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": true
+    },
+    {
+      "id": "4ad148aa1d8e",
+      "title": "The US is supercharging car dependency",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "source": "The Verge",
+      "category": "technology",
+      "timestamp": "2026-12-20T08:00:00-05:00",
+      "score": 0,
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "1f74b451460c",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "Ars Technica",
+      "category": "technology",
+      "timestamp": "2026-12-20T12:05:36+00:00",
+      "score": 0,
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "6a07b06dd79d",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "category": "technology",
+      "timestamp": "2026-12-20T06:59:15-05:00",
+      "score": 0,
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
       "id": "4c128d49e004",
       "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
       "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
@@ -13,7 +65,7 @@
       "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
       "sourceType": "rss",
       "commentCount": 0,
-      "isFeatured": true
+      "isFeatured": false
     },
     {
       "id": "fe0dd9b59f31",
@@ -115,58 +167,6 @@
       "timestamp": "2026-12-19T10:00:00-05:00",
       "score": 0,
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "c1ea75dca289",
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge",
-      "category": "technology",
-      "timestamp": "2026-12-19T09:00:00-05:00",
-      "score": 0,
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "e11e919995d6",
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "source": "The Verge",
-      "category": "technology",
-      "timestamp": "2026-12-19T09:00:00-05:00",
-      "score": 0,
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "6fd3ef5e8d64",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge",
-      "category": "technology",
-      "timestamp": "2026-12-19T08:00:00-05:00",
-      "score": 0,
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "e203baf15f2e",
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "source": "Ars Technica",
-      "category": "technology",
-      "timestamp": "2026-12-19T12:15:32+00:00",
-      "score": 0,
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
       "sourceType": "rss",
       "commentCount": 0,
       "isFeatured": false
