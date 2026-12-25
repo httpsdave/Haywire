@@ -3,17 +3,56 @@
   "slug": "science",
   "articles": [
     {
-      "id": "4497cc150d72",
-      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+      "id": "f16b5c07ea05",
+      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
       "source": "Science Daily",
       "category": "science",
-      "timestamp": "2026-12-24T12:40:53+00:00",
+      "timestamp": "2026-12-25T10:33:18+00:00",
       "score": 0,
       "thumbnail": null,
       "sourceType": "rss",
       "commentCount": 0,
       "isFeatured": true
+    },
+    {
+      "id": "fd78557a3d0c",
+      "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-25T07:33:38+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "ecd96ccdf8ff",
+      "title": "Ozempic may become less effective every time you stop and restart it",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-25T03:56:25+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "eb80257ce239",
+      "title": "A common dietary fat may be fueling chronic itching",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-24T22:27:26+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
     }
   ]
 }
