@@ -3,17 +3,30 @@
   "slug": "technology",
   "articles": [
     {
-      "id": "8870fd2d6bff",
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "id": "b99d87a80636",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "source": "TechCrunch",
       "category": "technology",
-      "timestamp": "2026-12-26T15:00:00+00:00",
+      "timestamp": "2026-12-26T18:25:12+00:00",
       "score": 0,
       "thumbnail": null,
       "sourceType": "rss",
       "commentCount": 0,
       "isFeatured": true
+    },
+    {
+      "id": "fbe06fca4606",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "timestamp": "2026-12-26T16:00:00+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
     },
     {
       "id": "32edf062fc8b",

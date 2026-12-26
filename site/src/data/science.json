@@ -3,17 +3,56 @@
   "slug": "science",
   "articles": [
     {
-      "id": "f16b5c07ea05",
-      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "id": "dd613c140abb",
+      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
       "source": "Science Daily",
       "category": "science",
-      "timestamp": "2026-12-25T10:33:18+00:00",
+      "timestamp": "2026-12-26T12:47:54+00:00",
       "score": 0,
       "thumbnail": null,
       "sourceType": "rss",
       "commentCount": 0,
       "isFeatured": true
+    },
+    {
+      "id": "3f577e7c13bf",
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-26T08:54:53+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "bbd6e2d8fd52",
+      "title": "Arctic sea ice is hiding far more life than scientists expected",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-26T01:29:17+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "85d098194d01",
+      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-25T23:28:36+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
     }
   ]
 }
