@@ -3,6 +3,32 @@
   "slug": "science",
   "articles": [
     {
+      "id": "1a6450da8807",
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-29T18:18:10+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": true
+    },
+    {
+      "id": "e3727d03b7a8",
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2026-12-29T18:07:29+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
+    },
+    {
       "id": "4d093a542083",
       "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
       "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
@@ -13,7 +39,7 @@
       "thumbnail": null,
       "sourceType": "rss",
       "commentCount": 0,
-      "isFeatured": true
+      "isFeatured": false
     },
     {
       "id": "fd224d6f4bf6",
@@ -74,32 +100,6 @@
       "source": "Science Daily",
       "category": "science",
       "timestamp": "2026-12-29T03:02:30+00:00",
-      "score": 0,
-      "thumbnail": null,
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "6671bae28885",
-      "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
-      "source": "Science Daily",
-      "category": "science",
-      "timestamp": "2026-12-29T01:46:46+00:00",
-      "score": 0,
-      "thumbnail": null,
-      "sourceType": "rss",
-      "commentCount": 0,
-      "isFeatured": false
-    },
-    {
-      "id": "3b6402cf59c2",
-      "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
-      "source": "Science Daily",
-      "category": "science",
-      "timestamp": "2026-12-29T01:13:07+00:00",
       "score": 0,
       "thumbnail": null,
       "sourceType": "rss",
