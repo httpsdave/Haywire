@@ -3,17 +3,30 @@
   "slug": "science",
   "articles": [
     {
-      "id": "06524829c01d",
-      "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+      "id": "41c07026863d",
+      "title": "A natural compound in green tea may help build muscle and fight fat",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
       "source": "Science Daily",
       "category": "science",
-      "timestamp": "2026-12-31T12:11:49+00:00",
+      "timestamp": "2027-01-01T10:05:26+00:00",
       "score": 0,
       "thumbnail": null,
       "sourceType": "rss",
       "commentCount": 0,
       "isFeatured": true
+    },
+    {
+      "id": "f41c83b7a080",
+      "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2027-01-01T07:53:41+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": false
     }
   ]
 }
