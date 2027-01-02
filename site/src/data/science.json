@@ -3,6 +3,19 @@
   "slug": "science",
   "articles": [
     {
+      "id": "3eda73e54184",
+      "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+      "source": "Science Daily",
+      "category": "science",
+      "timestamp": "2027-01-02T10:37:19+00:00",
+      "score": 0,
+      "thumbnail": null,
+      "sourceType": "rss",
+      "commentCount": 0,
+      "isFeatured": true
+    },
+    {
       "id": "795f06216301",
       "title": "A natural molecule could help you lose weight without losing the joy of eating",
       "url": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
@@ -13,7 +26,7 @@
       "thumbnail": null,
       "sourceType": "rss",
       "commentCount": 0,
-      "isFeatured": true
+      "isFeatured": false
     }
   ]
 }
